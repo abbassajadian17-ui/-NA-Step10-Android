@@ -10,9 +10,9 @@ android {
     defaultConfig {
         applicationId = "ir.na.step10"
         minSdk = 23
-        targetSdk = 28
-        versionCode = 3
-        versionName = "1.2"
+        targetSdk = 35
+        versionCode = 4
+        versionName = "1.3"
     }
 
     compileOptions {
@@ -25,9 +25,4 @@ kotlin {
     compilerOptions {
         jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
-}
-
-tasks.withType<org.gradle.api.tasks.compile.JavaCompile>().configureEach {
-    sourceCompatibility = "17"
-    targetCompatibility = "17"
 }
