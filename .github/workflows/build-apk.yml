@@ -18,6 +18,8 @@ jobs:
           java-version: '17'
       - name: نصب Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
       - name: ساخت APK
         run: gradle assembleDebug
       - name: بارگذاری فایل نصب
