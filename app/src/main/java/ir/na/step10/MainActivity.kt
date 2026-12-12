@@ -33,8 +33,15 @@ class MainActivity : Activity() {
     }
     private fun showScreen() {
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(14), dp(10), dp(14), dp(10)); setBackgroundColor(0xfff5f7fa.toInt()) }
+        val banner = ImageView(this).apply {
+            setImageResource(R.drawable.step10_background)
+            scaleType = ImageView.ScaleType.CENTER_CROP
+            contentDescription = "تصویر تراز روزانه قدم دهم"
+        }
+        root.addView(banner, LinearLayout.LayoutParams(-1, dp(170)))
         val header = text("تراز روزانه قدم دهم", 23f).apply { setTypeface(null, Typeface.BOLD); gravity = Gravity.CENTER }
         root.addView(header)
+        root.addView(text("سازنده: عباس سجادیان", 13f).apply { gravity = Gravity.CENTER; setTextColor(0xff52647a.toInt()) })
         root.addView(text("پاسخ‌ها و توضیحات شما فقط روی همین گوشی ذخیره می‌شوند.", 13f))
         status = text("تعداد سؤال‌ها: ${items.size}", 14f)
         root.addView(status)
