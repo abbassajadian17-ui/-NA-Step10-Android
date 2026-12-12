@@ -9,6 +9,13 @@ android {
         applicationId = "ir.na.step10"
         minSdk = 23
         targetSdk = 28
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
         versionCode = 1
         versionName = "1.0"
     }
